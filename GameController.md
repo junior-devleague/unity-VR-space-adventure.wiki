@@ -5,8 +5,8 @@ using UnityEngine.SceneManagement;
 
 public class GameController : MonoBehaviour {
 
-	public Ship ship;
-	public GameObject asteroidPrefab;
+	public Ship ship; // Reference to the ship object.
+	public GameObject asteroidPrefab; // Variable that will be assigned the Asteroid prefab.
 	public TextMesh infoText; // Game timer text
 	public int asteroidAmount = 10; // amount of asteroids that will spawn from prefab
 	public float spawnDistance = 20f; // distance between asteroids
