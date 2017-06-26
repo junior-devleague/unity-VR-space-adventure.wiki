@@ -52,9 +52,6 @@ public class GameController : MonoBehaviour {
 			infoText.text = "You win!\nYour time:" + Mathf.Floor (gameTimer);
 
 			gameOverTimer -= Time.deltaTime;
-			if (gameOverTimer <= 0f) {
-				SceneManager.LoadScene (SceneManager.GetActiveScene().name);
-			}
 		}
 	}
 }
