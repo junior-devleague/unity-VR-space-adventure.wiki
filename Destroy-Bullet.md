@@ -2,7 +2,7 @@
 using UnityEngine;
 using System.Collections;
 
-public class DestroyAfterSeconds : MonoBehaviour {
+public class DestroyBullet : MonoBehaviour {
 
 	public float lifetime = 2f;
 
