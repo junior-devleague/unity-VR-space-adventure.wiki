@@ -42,7 +42,7 @@ public class Asteroid : MonoBehaviour {
 			if (health == 0) {
 				Destroy (gameObject);
 			}
-		} else if (OtherCollider.GetComponent<Ship> () != null) {
+		} else if (OtherCollider.GetComponent<SpaceShip> () != null) {
 			SceneManager.LoadScene (SceneManager.GetActiveScene().name);
 		}
 	}
