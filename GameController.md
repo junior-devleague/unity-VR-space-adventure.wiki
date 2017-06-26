@@ -38,7 +38,10 @@ public class GameController : MonoBehaviour {
 	void Update () {
 
 		// GameOver Logic
+
+                // Counts how many asteroids their are.
 		int remainingAsteroids = transform.GetComponentsInChildren<Asteroid> ().Length;
+
 		bool isGameOver = (remainingAsteroids == 0);
 
 		if (isGameOver == false) { 
