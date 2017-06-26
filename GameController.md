@@ -7,7 +7,7 @@ public class GameController : MonoBehaviour {
 
 	public SpaceShip Ship; // Reference to the SpaceShip script.
 	public GameObject asteroidPrefab; // Variable that will be assigned the Asteroid prefab.
-	public TextMesh infoText; // Game timer text
+	public TextMesh infoText; // Reference to Text object.
 	public int asteroidAmount = 10; // amount of asteroids that will spawn from prefab
 	public float spawnDistance = 20f; // distance between asteroids
 
