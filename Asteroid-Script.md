@@ -35,13 +35,15 @@ public class Asteroid : MonoBehaviour {
 		if (OtherCollider.GetComponent<Bullet> () != null) {
 			health--;
   
-			// Destroy bullet
+			// Destroy Bullet
 			Destroy (OtherCollider.gameObject);
 
 			// Destroy asteroid when health = 0
 			if (health == 0) {
 				Destroy (gameObject);
 			}
+
+                 // If asteroid hits spaceship, load current scene aka restart game
 		} else if (OtherCollider.GetComponent<SpaceShip> () != null) {
 			SceneManager.LoadScene (SceneManager.GetActiveScene().name);
 		}
