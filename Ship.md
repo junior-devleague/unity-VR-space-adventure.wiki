@@ -2,7 +2,7 @@
 using UnityEngine;
 using System.Collections;
 
-public class Ship : MonoBehaviour {
+public class SpaceShip : MonoBehaviour {
 
 	// public float speed = 4.5f; // only for desktop not mobile
 	public float shootingCooldown = 0.5f;
