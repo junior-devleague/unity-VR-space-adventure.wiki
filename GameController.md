@@ -23,6 +23,7 @@ public class GameController : MonoBehaviour {
 
 			asteroidObject.transform.SetParent (transform);
 
+                        // Pick random from range of 0 - 360
 			float randomAngle = Random.Range (0, 2 * Mathf.PI);
 			float randomHeightAngle = Random.Range (0, 2 * Mathf.PI);
 
