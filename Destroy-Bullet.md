@@ -4,7 +4,7 @@ using System.Collections;
 
 public class DestroyBullet : MonoBehaviour {
 
-	public float lifetime = 2f;
+	public float bulletLife = 3f; // life will be 3 seconds
 
 	// Use this for initialization
 	void Start () {
@@ -13,8 +13,8 @@ public class DestroyBullet : MonoBehaviour {
 	
 	// Update is called once per frame
 	void Update () {
-		lifetime -= Time.deltaTime;
-		if (lifetime <= 0f) {
+		bulletLife -= Time.deltaTime;
+		if (bulletLife <= 0f) {
 			Destroy (gameObject);
 		}
 	}
