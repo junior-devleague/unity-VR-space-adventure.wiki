@@ -26,7 +26,7 @@ public class Asteroid : MonoBehaviour {
 			0,
 			transform.localEulerAngles.y + rotatingSpeed * Time.deltaTime,
 			0
-			);
+		);
 	}
 
 	// Logic for when bullet hits asteroid
