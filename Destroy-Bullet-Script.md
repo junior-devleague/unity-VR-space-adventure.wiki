@@ -13,9 +13,10 @@ public class DestroyBullet : MonoBehaviour {
 	
 	// Update is called once per frame
 	void Update () {
+
 		bulletLife -= Time.deltaTime;
 		if (bulletLife <= 0f) {
-			Destroy (gameObject); // will destroy bullet when time reaches 0.
+			Destroy (gameObject); // Will destroy bullet when time reaches 0.
 		}
 	}
 }
