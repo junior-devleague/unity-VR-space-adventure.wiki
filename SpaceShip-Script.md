@@ -5,9 +5,9 @@ using System.Collections;
 public class SpaceShip : MonoBehaviour {
 
 	// public float speed = 4.5f; // only for desktop not mobile
-	public float shootingCooldown = 0.5f; // .5 second delay between shooting bullets.
-	public GameObject bulletPrefab;
-	public GameObject bulletOrigin;
+	public float shootingCoolDown = 0.5f; // .5 second delay between shooting bullets.
+	public GameObject bulletPrefab; // Will store reference to our Bullet prefab.
+	public GameObject bulletOrigin; // Store reference to BulletOrigin object.
 
 	private float shootingTimer;
 
