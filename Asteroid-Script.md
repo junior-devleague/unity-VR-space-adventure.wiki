@@ -6,9 +6,9 @@ using UnityEngine.SceneManagement;
 
 public class Asteroid : MonoBehaviour {
 	
-	public int health = 3; // initial health of asteroid
-	public float rotatingSpeed = 15f;
-	public float speed;
+	public int health = 3; // Initial health of asteroid.
+	public float rotatingSpeed = 15f; // Rotation speed of asteroid.
+	public float speed; // Speed variable to be set by user.
 
 	// Use this for initialization
 	void Start () {
@@ -21,7 +21,7 @@ public class Asteroid : MonoBehaviour {
 		// Forward movement for asteroid
 		transform.position += transform.forward * speed * Time.deltaTime;
 
-		// Handles rotation on Y axis for asteroid
+		// EulerAngles handles rotation for XYZ axis. This will just rotate asteroid on Y axis.
 		transform.localEulerAngles = new Vector3 (
 			0,
 			transform.localEulerAngles.y + rotatingSpeed * Time.deltaTime,
@@ -33,7 +33,7 @@ public class Asteroid : MonoBehaviour {
 	void OnTriggerEnter(Collider OtherCollider) {
 		
 		if (OtherCollider.GetComponent<Bullet> () != null) {
-			health--;
+			health--; // Decrease health of asteroid.
   
 			// Destroy Bullet
 			Destroy (OtherCollider.gameObject);
